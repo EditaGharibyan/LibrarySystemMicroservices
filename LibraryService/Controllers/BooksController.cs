@@ -9,7 +9,7 @@ namespace LibraryService.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
-    [Authorize] // All need auth
+    [Authorize] 
     public class BooksController : ControllerBase
     {
         private readonly LibraryDbContext _context;
